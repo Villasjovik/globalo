@@ -1,0 +1,9 @@
+{
+  "svgPath": "globalo.svg",
+  "svgFilename": "globalo.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://globalo.pl/data/gfx/mask/eng/logo_1_big.jpg"
+}
